@@ -1,4 +1,4 @@
-# 💧 EMULSIFY
+# EMULSIFY
 
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge&logo=activity&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -61,3 +61,4 @@ Create a `.env` file in the root directory:
 GOOGLE_API_KEY=your_google_api_key_here
 WEAVIATE_URL=http://localhost:8080
 WEAVIATE_API_KEY=your_weaviate_api_key
+
