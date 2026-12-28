@@ -1,6 +1,6 @@
-streamlit
-python-dotenv
-google-generativeai
-weaviate-client
-pypdf
-langchain
+streamlit>=1.30.0
+python-dotenv>=1.0.0
+google-generativeai>=0.3.2
+weaviate-client>=4.0.0
+pypdf>=4.0.0
+langchain-text-splitters>=0.2.0
